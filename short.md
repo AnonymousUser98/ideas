@@ -12,3 +12,4 @@ This is just a list of simple things that should exist. These ideas aren't very 
 - A web browser replacement for Kobo eReaders that actually works with modern websites.
 - WiiGSC that runs directly on the Wii.
 - A FOSS PDF editor with a similar appearance and functionality as PDF X-Change Editor.
+- A way to patch Wii games launched from USB loaders (possibly through cIOS) to have a HOME menu with an option to return to the USB loader (in addition to the Wii Menu option).
